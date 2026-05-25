@@ -1,0 +1,13 @@
+{
+  "name": "eBot Translator (JP-VN)  0.4.5",
+  "description": "A high-performance Japanese-Vietnamese translation tool with offline history and voice capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API",
+    "Translation",
+    "Speech to Text",
+    "Text to Speech"
+  ]
+}
